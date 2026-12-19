@@ -7,9 +7,9 @@ export default function PackagesSection() {
   return (
     <section id="packages" className="bg-[#F7F5EF] py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+        <div className="flex flex-col justify-between gap-6 text-center sm:text-left lg:flex-row lg:items-end">
           <div>
-            <span className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-widest text-[#D5AD62]">
+            <span className="inline-flex items-center justify-center gap-2 text-xs font-extrabold uppercase tracking-widest text-[#D5AD62] sm:justify-start">
               <span className="h-px w-6 bg-[#D5AD62]" />
               Travel Packages
             </span>
@@ -17,7 +17,7 @@ export default function PackagesSection() {
               Popular Maharashtra Routes
             </h2>
           </div>
-          <p className="max-w-lg text-base text-[#103B2F]/75">
+          <p className="mx-auto max-w-lg text-base text-[#103B2F]/75 sm:mx-0">
             Customizable outstation itineraries from Pune. Share your dates and
             group size to receive a tailored vehicle quote.
           </p>

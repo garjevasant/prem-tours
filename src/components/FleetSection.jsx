@@ -15,9 +15,9 @@ export default function FleetSection({ onSelectVehicle }) {
   return (
     <section id="fleet" className="bg-[#F7F5EF] py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+        <div className="flex flex-col justify-between gap-6 text-center sm:text-left lg:flex-row lg:items-end">
           <div>
-            <span className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-widest text-[#D5AD62]">
+            <span className="inline-flex items-center justify-center gap-2 text-xs font-extrabold uppercase tracking-widest text-[#D5AD62] sm:justify-start">
               <span className="h-px w-6 bg-[#D5AD62]" />
               Our Fleet
             </span>
@@ -25,7 +25,7 @@ export default function FleetSection({ onSelectVehicle }) {
               Curated Vehicles for Every Journey
             </h2>
           </div>
-          <p className="max-w-lg text-base text-[#103B2F]/75">
+          <p className="mx-auto max-w-lg text-base text-[#103B2F]/75 sm:mx-0">
             From Pune city sedans and family Innova Crystas to 17-seater
             travellers and executive luxury cars — choose the ride that fits your
             group.
@@ -36,7 +36,7 @@ export default function FleetSection({ onSelectVehicle }) {
         <div
           role="tablist"
           aria-label="Filter fleet by vehicle category"
-          className="mt-10 flex flex-wrap gap-2.5"
+          className="mt-10 flex flex-wrap justify-center gap-2.5 sm:justify-start"
         >
           {FLEET_CATEGORIES.map((cat) => {
             const active = activeCategory === cat.id;

@@ -50,15 +50,15 @@ export default function WhyChooseUs() {
             </div>
           </motion.div>
 
-          <div className="lg:col-span-7">
-            <span className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-widest text-[#D5AD62]">
+          <div className="text-center sm:text-left lg:col-span-7">
+            <span className="inline-flex items-center justify-center gap-2 text-xs font-extrabold uppercase tracking-widest text-[#D5AD62] sm:justify-start">
               <span className="h-px w-6 bg-[#D5AD62]" />
               Why Choose Us
             </span>
             <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl">
               A Higher Standard of Road Travel
             </h2>
-            <p className="mt-3 max-w-2xl text-base text-[#F7F5EF]/80">
+            <p className="mx-auto mt-3 max-w-2xl text-base text-[#F7F5EF]/80 sm:mx-0">
               We focus on what matters most on every trip: courteous chauffeurs,
               clean AC vehicles, and clear communication from pickup to drop.
             </p>
@@ -66,6 +66,12 @@ export default function WhyChooseUs() {
             <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2">
               {WHY_CHOOSE_US.map((item, idx) => {
                 const Icon = ICON_MAP[item.icon] || ShieldCheck;
+                const accent =
+                  idx % 3 === 0
+                    ? "bg-[#20C997]/20 text-[#20C997]"
+                    : idx % 3 === 1
+                    ? "bg-[#D5AD62]/20 text-[#D5AD62]"
+                    : "bg-sky-400/20 text-sky-300";
                 return (
                   <motion.div
                     key={item.title}
@@ -75,8 +81,10 @@ export default function WhyChooseUs() {
                     transition={{ duration: 0.4, delay: idx * 0.05 }}
                     className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur-sm transition-colors hover:border-[#20C997]/40 hover:bg-white/10"
                   >
-                    <div className="flex items-start gap-3.5">
-                      <span className="mt-0.5 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#20C997]/15 text-[#20C997]">
+                    <div className="flex flex-col items-center gap-3.5 text-center sm:flex-row sm:items-start sm:text-left">
+                      <span
+                        className={`mt-0.5 inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl ${accent}`}
+                      >
                         <Icon className="h-5 w-5" aria-hidden="true" />
                       </span>
                       <div>
