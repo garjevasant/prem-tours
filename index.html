@@ -1,211 +1,49 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f8f4">
-  <link rel="icon" type="image/png" href="images/logo.png">
-  <meta name="description" content="Comfortable Pune cab rentals for airport transfers, outstation trips, local rides and Maharashtra tours. Book with Prem Tours and Travels.">
-  <title>Prem Tours and Travels | Pune Cab & Outstation Service</title>
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Prem Tours & Travels">
-  <meta property="og:title" content="Prem Tours & Travels | Pune Cab & Outstation Service">
-  <meta property="og:description" content="Your Journey, Our Responsibility. Book comfortable AC cabs for Pune airport transfers, outstation trips, local rides and Maharashtra tours.">
-  <meta property="og:url" content="https://garjevasant.github.io/prem-tours/">
-  <meta property="og:image" content="https://garjevasant.github.io/prem-tours/images/logo.png">
-  <meta property="og:image:secure_url" content="https://garjevasant.github.io/prem-tours/images/logo.png">
-  <meta property="og:image:width" content="512">
-  <meta property="og:image:height" content="512">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Prem Tours & Travels">
-  <meta name="twitter:description" content="Your Journey, Our Responsibility. Comfortable cab bookings across Pune and Maharashtra.">
-  <meta name="twitter:image" content="https://garjevasant.github.io/prem-tours/images/logo.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="loader" id="loader"><div class="loader-car"><i data-i="car"></i></div><div class="loader-line"></div></div>
-  <div class="scroll-bar" id="scrollBar"></div>
-
-  <header class="navbar" id="navbar">
-    <div class="nav-inner">
-      <a class="brand" href="#home" aria-label="Prem Tours and Travels home">
-        <img class="brand-mark" src="images/logo.png" alt="Prem Tours and Travels logo">
-        <span class="brand-copy"><strong>Prem Tours &amp; Travels</strong><span>Your Journey, Our Responsibility.</span></span>
-      </a>
-      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-        <a href="#home">Home</a><a href="#fleet">Our Fleet</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#contact">Contact</a>
-      </nav>
-      <div class="nav-actions">
-        <a class="btn btn-primary magnetic" href="#" data-whatsapp="Hello, I would like to enquire about booking a cab.">Book on WhatsApp <i data-i="arrow"></i></a>
-        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><i data-i="menu"></i></button>
-      </div>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-bg" id="heroBg"></div>
-      <span class="blob b1"></span><span class="blob b2"></span>
-      <div class="container hero-inner">
-        <div class="hero-content">
-          <div class="eyebrow"><span class="live-dot"></span> Pune rides, made effortless</div>
-          <h1>
-            <span class="ln" style="--n:1"><span>Drive in comfort</span></span>
-            <span class="ln" style="--n:2"><span>with <b class="gradient-text">Prem Tours</b></span></span>
-            <span class="ln" style="--n:3"><span>&amp; Travels</span></span>
-          </h1>
-          <p>Safe, punctual and well-maintained AC cabs for outstation journeys, local Pune rides, airport transfers and corporate travel.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary magnetic" href="#booking">Plan your ride <i data-i="arrow"></i></a>
-            <a class="btn btn-outline magnetic" href="#fleet"><i data-i="car"></i> Explore our fleet</a>
-          </div>
-          <div class="hero-proof">
-            <span class="proof-item"><i data-i="shield"></i> Verified drivers</span>
-            <span class="proof-item"><i data-i="sparkles"></i> Clean AC cars</span>
-            <span class="proof-item"><i data-i="clock"></i> 24/7 assistance</span>
-          </div>
-        </div>
-
-        <form class="booking-card spot" id="booking" novalidate>
-          <h2>Where to next?</h2>
-          <p>Share your trip details for a quick quote.</p>
-          <div class="form-grid">
-            <div class="field"><label for="carType">Choose your vehicle</label><select id="carType" name="car" required></select></div>
-            <div class="field"><label for="pickup">Pickup location</label><input id="pickup" name="pickup" placeholder="e.g. Pune Airport" autocomplete="street-address" required></div>
-            <div class="field-row">
-              <div class="field"><label for="tripDate">Trip date</label><input id="tripDate" name="date" type="date" required></div>
-              <div class="field"><label for="tripType">Trip type</label><select id="tripType" name="trip"><option>One way</option><option>Round trip</option><option>Local</option></select></div>
-            </div>
-            <div class="field"><label for="km">Approx. distance: <b id="kmOut">120</b> km</label><input id="km" name="km" type="range" min="10" max="800" step="10" value="120"></div>
-            <div class="fare"><span>Indicative fare</span><b id="fareVal">Select a vehicle</b></div>
-            <button class="btn btn-primary" type="submit">Get instant quote on WhatsApp <i data-i="arrow"></i></button>
-          </div>
-          <p class="form-note">No payment required to enquire · We’ll confirm availability and fare</p>
-        </form>
-      </div>
-      <div class="hero-bottom"><span></span> SCROLL TO EXPLORE</div>
-    </section>
-
-    <div class="trust-strip">
-      <div class="container trust-inner">
-        <span class="trust-title">Travel with confidence</span>
-        <span class="trust-badge"><i data-i="clock"></i> Available around the clock</span>
-        <span class="trust-badge"><i data-i="shield"></i> Professional drivers</span>
-        <span class="trust-badge"><i data-i="sparkles"></i> Clean, cared-for cars</span>
-        <span class="trust-badge"><i data-i="heart"></i> Friendly local service</span>
-      </div>
-    </div>
-
-    <section class="section" id="fleet">
-      <div class="container">
-        <div class="section-top" data-reveal>
-          <div><span class="section-kicker">The right ride</span><h2 class="section-heading">Our premium <span class="gradient-text">fleet</span></h2></div>
-          <p class="section-copy">From quick airport drop-offs to family holidays and group getaways, find a comfortable ride for every journey.</p>
-        </div>
-        <div class="filter-row" data-reveal role="group" aria-label="Filter vehicles">
-          <button class="filter-btn active" data-filter="all">All vehicles</button><button class="filter-btn" data-filter="sedan">Sedan</button>
-          <button class="filter-btn" data-filter="suv">SUV</button><button class="filter-btn" data-filter="muv">MUV</button><button class="filter-btn" data-filter="group">Luxury / Group</button>
-        </div>
-        <div class="fleet-grid" id="fleetGrid"></div>
-        <p class="fleet-footnote">*Displayed per-kilometre fares are indicative examples only. Final fare depends on route, vehicle availability, tolls, taxes and trip terms; please confirm before booking.</p>
-      </div>
-    </section>
-
-    <div class="marquee" aria-label="Popular routes and services"><div class="marquee-track" id="marquee"></div></div>
-
-    <section class="section services-section" id="services">
-      <div class="container">
-        <div data-reveal><span class="section-kicker">More than a ride</span><h2 class="section-heading">Travel that fits <span class="gradient-text">your plans</span></h2><p class="section-copy">Thoughtful transport for everyday plans, special occasions and the journeys in between.</p></div>
-        <div class="services-grid" id="servicesGrid" data-stagger></div>
-      </div>
-    </section>
-
-    <section class="section why-section">
-      <div class="container">
-        <div class="why-layout">
-          <div class="why-visual" data-reveal><img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1100&q=85" alt="Comfortable car interior prepared for a journey" loading="lazy"><div class="visual-note"><strong>Your journey, thoughtfully taken care of.</strong><span>Clear communication from pickup to drop-off.</span></div></div>
-          <div data-reveal><span class="section-kicker">The Prem difference</span><h2 class="section-heading">Good journeys start with <span class="gradient-text">good people</span></h2><p class="section-copy">We make getting there feel simpler: a comfortable car, a courteous driver and a team that keeps you in the loop.</p>
-            <div class="why-points">
-              <span class="why-point"><i data-i="check"></i> Easy booking by call or WhatsApp</span><span class="why-point"><i data-i="check"></i> Vehicle matched to your trip</span>
-              <span class="why-point"><i data-i="check"></i> Upfront trip details and fare</span><span class="why-point"><i data-i="check"></i> Support when plans change</span>
-            </div>
-          </div>
-        </div>
-        <div class="stats" data-stagger>
-          <div class="stat-card spot" data-reveal><div class="stat-number" data-count="500" data-suffix="+">0</div><div class="stat-label">Happy customers</div></div>
-          <div class="stat-card spot" data-reveal><div class="stat-number" data-count="50" data-suffix="+">0</div><div class="stat-label">Vehicles in our network</div></div>
-          <div class="stat-card spot" data-reveal><div class="stat-number">24/7</div><div class="stat-label">Booking assistance</div></div>
-          <div class="stat-card spot" data-reveal><div class="stat-number" data-count="100" data-suffix="%">0</div><div class="stat-label">Care in every ride</div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section packages-section" id="packages">
-      <div class="container">
-        <div class="section-top" data-reveal>
-          <div><span class="section-kicker">Take the scenic route</span><h2 class="section-heading">Popular Pune <span class="gradient-text">getaways</span></h2></div>
-          <p class="section-copy">Tell us when you want to go. We’ll help match your route and group with the right vehicle.</p>
-        </div>
-        <div class="packages-grid" id="packagesGrid" data-stagger></div>
-      </div>
-    </section>
-
-    <section class="section contact-section" id="contact">
-      <div class="container">
-        <div data-reveal><span class="section-kicker">Let’s get you moving</span><h2 class="section-heading">Talk to a real <span class="gradient-text">person</span></h2><p class="section-copy">Have a route in mind or need help choosing a car? Reach out and tell us what you need.</p></div>
-        <div class="contact-layout">
-          <div class="contact-info" data-reveal data-stagger>
-            <a class="contact-card spot" data-call href="#"><span class="contact-icon"><i data-i="phone"></i></span><span><small>Call our team</small><strong data-phone-display>+91 98501 01772</strong></span></a>
-            <a class="contact-card spot" href="#" data-secondary-call><span class="contact-icon"><i data-i="phone"></i></span><span><small>Alternate number</small><strong>+91 96657 75421</strong></span></a>
-            <a class="contact-card spot" href="#" data-whatsapp="Hello Prem Tours and Travels, I would like to enquire about a cab booking."><span class="contact-icon"><i data-i="msg"></i></span><span><small>Chat on WhatsApp</small><strong>Send us your trip details</strong></span></a>
-            <a class="contact-card spot" href="mailto:popat.jaybhay1994@gmail.com"><span class="contact-icon"><i data-i="mail"></i></span><span><small>Email</small><strong>popat.jaybhay1994@gmail.com</strong></span></a>
-            <div class="contact-card spot"><span class="contact-icon"><i data-i="pin"></i></span><span><small>Office address</small><strong>Jyoti Complex, Flat 102, Opp. Garava Hotel, Avhalwadi Road, Wagholi, Pune 412207</strong></span></div>
-          </div>
-          <div class="map-card" data-reveal>
-            <iframe title="Map showing Prem Tours and Travels office in Wagholi, Pune" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Jyoti%20Complex%2C%20Avhalwadi%20Road%2C%20Wagholi%2C%20Pune%20412207&output=embed"></iframe>
-            <div class="map-label"><span>Serving Pune and destinations across Maharashtra</span><a href="https://www.google.com/maps/search/?api=1&query=Jyoti%20Complex%2C%20Avhalwadi%20Road%2C%20Wagholi%2C%20Pune%20412207" target="_blank" rel="noopener noreferrer">Get directions ↗</a></div>
-          </div>
-        </div>
-        <div class="inquiry-wrap">
-          <form class="inquiry-form spot" id="contactForm" data-reveal novalidate>
-            <h3>Send a trip enquiry</h3><p>Fill in the basics and we’ll open a WhatsApp message with your details.</p>
-            <div class="form-grid">
-              <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="Name" required></div>
-              <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+91 ..." pattern="[+0-9 ()\-]{8,18}" required></div>
-              <div class="field field-wide"><label for="contactPickup">Pickup / destination</label><input id="contactPickup" name="pickup" placeholder="Where are you travelling from / to?" required></div>
-              <div class="field field-wide"><label for="message">Trip details</label><textarea id="message" name="message" placeholder="Date, destination, passengers or any other details"></textarea></div>
-              <button class="btn btn-primary" type="submit">Continue on WhatsApp <i data-i="arrow"></i></button>
-            </div>
-          </form>
-          <aside class="inquiry-aside spot" data-reveal>
-            <h3>Personal plans. Easier travel.</h3><p>We’ll help you figure out the details before you set off.</p>
-            <div class="aside-feature"><i data-i="check"></i><span>Tell us your date, route and group size.</span></div>
-            <div class="aside-feature"><i data-i="check"></i><span>We’ll suggest a suitable vehicle and confirm availability.</span></div>
-            <div class="aside-feature"><i data-i="check"></i><span>Review the fare and trip terms before you confirm.</span></div>
-          </aside>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-copy">© <span id="year"></span> Prem Tours and Travels · Pune, Maharashtra</div>
-      <div class="footer-links"><a href="#fleet">Our fleet</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
-      <div class="footer-copy">Proprietor: Popat Baban Jaybhaye · UDYAM-MH-26-1285666</div>
-    </div>
-  </footer>
-
-  <div class="floating-actions" aria-label="Quick contact">
-    <a class="float-btn whatsapp" href="#" data-whatsapp="Hello Prem Tours and Travels, I would like to enquire about a cab booking." aria-label="Chat with us on WhatsApp"><i data-i="msg"></i></a>
-    <a class="float-btn call" data-call href="#" aria-label="Call Prem Tours and Travels"><i data-i="phone"></i></a>
-  </div>
-  <button class="to-top" id="toTop" aria-label="Scroll to top"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18"/><circle class="progress" cx="20" cy="20" r="18"/></svg><i data-i="up"></i></button>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-  <script src="script.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#103B2F" />
+    <link rel="icon" type="image/webp" href="./images/logo.webp" />
+    <title>Prem Tours &amp; Travels | Luxury Cab &amp; Outstation Service, Pune</title>
+    <meta
+      name="description"
+      content="Prem Tours &amp; Travels, Pune, Maharashtra. Experience premium, safe, and comfortable travel for Pune city rides, airport transfers, outstation journeys, 17-seater travellers, and corporate travel."
+    />
+    <meta
+      name="keywords"
+      content="Prem Tours and Travels, Pune cab service, Pune airport taxi, Mumbai airport transfer, Innova Crysta Pune, 17 seater traveller Pune, outstation cabs Maharashtra"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Prem Tours &amp; Travels" />
+    <meta
+      property="og:title"
+      content="Prem Tours &amp; Travels | Every Journey, Elevated."
+    />
+    <meta
+      property="og:description"
+      content="Your Journey, Our Responsibility. Book chauffeur-driven sedans, SUVs, Innova Crysta, 17-seater travellers, and luxury vehicles in Pune."
+    />
+    <meta property="og:url" content="https://garjevasant.github.io/prem-tours/" />
+    <meta
+      property="og:image"
+      content="https://garjevasant.github.io/prem-tours/images/logo.webp"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Prem Tours &amp; Travels | Pune" />
+    <meta
+      name="twitter:description"
+      content="Experience premium, safe and comfortable travel with Prem Tours &amp; Travels, Pune."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#F7F5EF] text-[#103B2F] antialiased selection:bg-[#20C997]/20 selection:text-[#103B2F]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
