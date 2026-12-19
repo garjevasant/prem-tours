@@ -44,10 +44,21 @@ const paintIcons = (root = document) => $$("[data-i]", root).forEach((el) => (el
 /* ============ DATA (yahan edit karo) ============ */
 const CARS = [
   { name: "Maruti Swift", type: "Hatchback", cat: "sedan", sub: "Hatchback", price: 12, photo: "images/swift.png", alt: "Red Maruti Swift hatchback", seats: "5 seats", fuel: "Petrol", transmission: "Manual" },
+  { name: "Maruti WagonR", type: "Hatchback", cat: "sedan", sub: "Hatchback", price: 11, photo: "images/wagonr.png", alt: "Silver Maruti WagonR hatchback", seats: "5 seats", fuel: "CNG / Petrol", transmission: "Manual" },
   { name: "Maruti Dzire", type: "Sedan", cat: "sedan", sub: "Sedan", price: 12, photo: "images/dzire.png", alt: "Blue Maruti Dzire sedan", seats: "5 seats", fuel: "CNG / Petrol", transmission: "Manual" },
+  { name: "Hyundai Aura", type: "Sedan", cat: "sedan", sub: "Sedan", price: 12, photo: "images/hyundai-aura.png", alt: "White Hyundai Aura sedan", seats: "5 seats", fuel: "CNG / Petrol", transmission: "Manual" },
+  { name: "Toyota Etios", type: "Sedan", cat: "sedan", sub: "Sedan", price: 13, photo: "images/etios.png", alt: "White Toyota Etios sedan", seats: "5 seats", fuel: "Diesel / Petrol", transmission: "Manual" },
+  { name: "Honda City", type: "Sedan", cat: "sedan", sub: "Sedan", price: 15, photo: "images/honda-city.png", alt: "Silver Honda City sedan", seats: "5 seats", fuel: "Petrol", transmission: "Auto / Manual" },
   { name: "Maruti Ertiga", type: "MPV", cat: "muv", sub: "MPV", price: 15, photo: "images/ertiga.png", alt: "White Maruti Ertiga MPV", seats: "7 seats", fuel: "Petrol / CNG", transmission: "Manual" },
+  { name: "Kia Carens", type: "MPV", cat: "muv", sub: "MPV", price: 16, photo: "images/kia-carens.png", alt: "Blue Kia Carens MPV", seats: "7 seats", fuel: "Diesel / Petrol", transmission: "Manual" },
   { name: "Toyota Innova Crysta", type: "SUV / MPV", cat: "muv", sub: "SUV / MPV", price: 19, photo: "images/innova-crysta.png", alt: "Toyota Innova Crysta for family travel", seats: "7 seats", fuel: "Diesel", transmission: "Manual" },
+  { name: "Toyota Innova Hycross", type: "MPV", cat: "muv", sub: "MPV", price: 22, photo: "images/innova-hycross.png", alt: "Grey Toyota Innova Hycross MPV", seats: "7 seats", fuel: "Hybrid", transmission: "Auto" },
+  { name: "Mahindra Scorpio-N", type: "SUV", cat: "suv", sub: "SUV", price: 18, photo: "images/scorpio.png", alt: "Black Mahindra Scorpio-N SUV", seats: "7 seats", fuel: "Diesel", transmission: "Manual" },
+  { name: "Mahindra XUV700", type: "SUV", cat: "suv", sub: "SUV", price: 20, photo: "images/xuv700.png", alt: "Black Mahindra XUV700 SUV", seats: "7 seats", fuel: "Diesel", transmission: "Auto" },
   { name: "Toyota Fortuner", type: "SUV", cat: "suv", sub: "SUV", price: null, photo: "images/fortuner.png", alt: "Green Toyota Fortuner SUV", seats: "7 seats", fuel: "Diesel", transmission: "Auto" },
+  { name: "Mahindra Thar", type: "SUV", cat: "suv", sub: "SUV", price: null, photo: "images/thar.png", alt: "Red Mahindra Thar SUV", seats: "4 seats", fuel: "Diesel", transmission: "Manual" },
+  { name: "Ford Transit 17-Seater", type: "Group Van", cat: "group", sub: "17-Seater Van", price: null, photo: "images/ford-transit-17-seater.png", alt: "White Ford Transit 17-seater passenger van", seats: "17 seats", fuel: "Diesel", transmission: "Manual" },
+  { name: "Force Tempo Traveller", type: "Group Van", cat: "group", sub: "Tempo Traveller", price: null, photo: "images/tempo-traveller.png", alt: "White Force Tempo Traveller 13-seater", seats: "13 seats", fuel: "Diesel", transmission: "Manual" },
   { name: "Mercedes E-Class", type: "Luxury", cat: "group", sub: "Luxury", price: null, photo: "images/mercedes-e-class.png", alt: "Mercedes E-Class luxury sedan", seats: "4 seats", fuel: "Petrol", transmission: "Auto" }
 ];
 const SERVICES = [
